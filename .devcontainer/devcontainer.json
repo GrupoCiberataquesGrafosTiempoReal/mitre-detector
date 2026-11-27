@@ -4,7 +4,8 @@
     "runArgs": [
         "--gpus=all",
         "--ipc=host",
-        "--add-host=host.docker.internal:host-gateway"
+        "--add-host=host.docker.internal:host-gateway",
+        "--network=llm-net"
     ],
     "mounts": [
         "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
